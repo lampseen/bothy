@@ -4,28 +4,28 @@
 
 [[tool]]
 name = 'fd'
-tag = 'v10.5.1'
-version = '10.5.1'
+tag = 'v10.5.2'
+version = '10.5.2'
 
 [tool.sha256]
-darwin_aarch64 = '2d336895ed27b14c5cc9fc5eb22df03b3ee842b5dce80060e99d9cdc1b1b9fc7'
-darwin_x86_64 = '308ac4fa5f53798b4e4bd77d243ba65e77b3eaae1ef2fe4e2a8a4bb2128eedff'
-linux_aarch64 = '86800e7dbe423cc7ed14076f40983f1bc739a299ca9a5ae5604cf261a87b3865'
-linux_x86_64 = 'f6c95edb190c241df6fddc815a5bab4051444993ac5d92ddc6eec0e0dc2342c7'
-windows_x86_64 = 'e52306a600e60b7ba92019c81dc753e6ea6665379d005867d38215ffd14cf5c2'
+darwin_aarch64 = '81bf98a16d3d7230e4a9123fcede243d71ea31a577113476ed43f1cdf4773162'
+darwin_x86_64 = '0f02e6000a8c896cd254cf4dccc7da1e604e77a32c6783609eed5e4cb07785e3'
+linux_aarch64 = '4b144f38bd7352cd4c95020b58e8e575476e60edcdf1dc5e0733e3d01efba6dd'
+linux_x86_64 = '7e2d07fa2b8807642aaec67b7e2972a9fbe4db26fcb340a7372392db42b26694'
+windows_x86_64 = '7edac75ef96b7e9a01ebb251a21ee86ea365a09adcfb865f1ec3346a906153b6'
 
 [[tool]]
 name = 'fzf'
-tag = 'v0.74.5'
-version = '0.74.5'
+tag = 'v0.76.0'
+version = '0.76.0'
 verified = ['linux_x86_64', 'linux_aarch64', 'darwin_x86_64', 'darwin_aarch64', 'windows_x86_64']
 
 [tool.sha256]
-darwin_aarch64 = 'ada808c7401b9949ce8842274ac16a6b6193fd32dcada396884a6a9a89e5985a'
-darwin_x86_64 = 'aca6cab692e6c069e724a43070a448e18586c7c0fdd1139f6d487ec1680599ed'
-linux_aarch64 = 'cf058001da21724a469b714a29cf4aab9cbe860d218a0d6c1b5b661efad7784c'
-linux_x86_64 = 'd47d7f882972c7d674dbbba998ffa4116e68379616ffac7695d0671e9a722c5f'
-windows_x86_64 = '01f854ec8b9b47c99a7d78023638f7d2056cfb0af56b72dabd112032eed3993e'
+darwin_aarch64 = 'f081dc20c9f255b9ad1d4258f4b0cbb62a394783047202c0782f9c1497de1b0a'
+darwin_x86_64 = 'bd9bda839b8c317845f3e1175cf061ec5c2ddf20a29211b3785a866538814bba'
+linux_aarch64 = '1c392676742a34bbadbfd8d8b5223836016a6da9afdc35e6785e32d57d5e85b4'
+linux_x86_64 = '7eb7b8db41cd3d996979cc816e79221613aa841ab895943b4156fca44177d4a5'
+windows_x86_64 = '5d6a8aa923a912ca29e06e954387f7fae12db33e65d8b3600e370c2657763c42'
 
 [[tool]]
 name = 'jq'
@@ -42,29 +42,29 @@ windows_x86_64 = 'a6fc67fedaf9128a3309a1e2ebb8b986aeccf70122ee46d2cb4849e423f0c6
 
 [[tool]]
 name = 'lazygit'
-tag = 'v0.66.2'
-version = '0.66.2'
+tag = 'v0.68.0'
+version = '0.68.0'
 verified = ['linux_x86_64', 'linux_aarch64', 'darwin_x86_64', 'darwin_aarch64', 'windows_x86_64']
 
 [tool.sha256]
-darwin_aarch64 = 'fadda59ae7665ba556fcbaa704c7eade6e40d016d3f3b25d6327dd1f3f906a0c'
-darwin_x86_64 = 'de5d3771e4befa6fe17590e21445614998adc1ef34a71f4003df6764247517ab'
-linux_aarch64 = '79a3161eeb642f0473e23db6341f7baabd4a5933e921a9c1167c5d5c765c41a4'
-linux_x86_64 = '158efc9ddfa1241fab5fb3526bb442c8dc6c4b1904d73213b9e4e93e03c52034'
-windows_x86_64 = '8b1e2194c2d8ac660f0a132cb4384e9d2fe1405217a144e280df16383c18d45c'
+darwin_aarch64 = 'fe9fec74347dd42eb82d89c85ad0cfc8182b127d64ab1abc10168ae5c810862e'
+darwin_x86_64 = 'c1959acf74a07087eb5892a7064981a16b8438973723950a2936d6e76a3b1901'
+linux_aarch64 = '13b33efd07da18bb72728c794aafbcd5a5f6dd21ad427a235e4edf161660ccce'
+linux_x86_64 = 'a6d8b2b1e193f5a51cd69d7f33009d38842e57740a38099deb0a2865cd7c58a4'
+windows_x86_64 = 'b8268b59245b7c78267137000194ff23c9072c9d7797689b82f8c7f67e1687b8'
 
 [[tool]]
 name = 'ripgrep'
-tag = '15.2.0'
-version = '15.2.0'
+tag = '16.0.0'
+version = '16.0.0'
 verified = ['linux_x86_64', 'linux_aarch64', 'darwin_x86_64', 'darwin_aarch64', 'windows_x86_64']
 
 [tool.sha256]
-darwin_aarch64 = '3750b2e93f37e0c692657da574d7019a101c0084da05a790c83fd335bad973e4'
-darwin_x86_64 = 'af7825fcc69a2afc7a7aea55fc9af90e26421d8f20fe59df32e233c0b8a231c1'
-linux_aarch64 = 'a740b91c82eaf9914cfedd353572f2791cbe0162c84101ee0951058f4dcbc90d'
-linux_x86_64 = '33e15bcf1624b25cdd2a55813a47a2f95dbe126268203e76aa6a585d1e7b149c'
-windows_x86_64 = '71b2fef860abe467217a538ff31de02f5258807c0129f771846f87bd029aafc5'
+darwin_aarch64 = '5a145656d5067144001bfce6648767fd3254599aa736f1ffdb7fb907760b8ca1'
+darwin_x86_64 = 'aa9183b0e0bfac03c5818895ad18b75001c402d230063898abfe5a58cd413caa'
+linux_aarch64 = '0b0bddcfaf42be1f3c56bf929d70defd1a2d96f2577aecbd7029a3734ddb4740'
+linux_x86_64 = '54268ab4643c00a290a29b0086066d64b3f56236dd805ec64629a86f9bd29fd0'
+windows_x86_64 = 'f418ae83e63046a94a7b5f3a44bf3a169f66e689164856ecee02547131c73931'
 
 [[tool]]
 name = 'yazi'
@@ -93,12 +93,12 @@ windows_x86_64 = 'e4684687ebabdaf5fba416df3db818f359c05b7121e949b62f9bf049847989
 
 [[tool]]
 name = 'zoxide'
-tag = 'v0.10.0'
-version = '0.10.0'
+tag = 'v0.11.0'
+version = '0.11.0'
 
 [tool.sha256]
-darwin_aarch64 = 'b55ae6f2f5f23d0a6ccb3bd4eeb2af9c7e0a6556e5255c82100e40305129bbb0'
-darwin_x86_64 = '18ab7ae2633ad6e2ab79a4e665cbba1e95b7c872d44523326efb793202451dad'
-linux_aarch64 = 'f1f16c5d6298d63dee467eedea1cdcd8490e43e493bea43acd416dc9033ef641'
-linux_x86_64 = '2d93385b99f3e82cf2701609a1bffcad863fbeb75aa3fe7eb6be4d29be68b1ae'
-windows_x86_64 = 'f465ae548f8754c8e7edbc60b45fbf58c92bfe123db83d790252d6810fa5daf1'
+darwin_aarch64 = '9839424d03dd917b1042f5a2382d23f8681d190542a3983c81a653265db3b1a8'
+darwin_x86_64 = 'e14c3f17aa93ff5b4478c96ed46fe364b3723a342c8cb2d9255c94b02f75ed76'
+linux_aarch64 = 'e45793bd38b9ef8aedfda080180a8e34a34ff09a66b0c01f4c610d7ef0ee1bf5'
+linux_x86_64 = '566b8401ac2bf1bb8e3c7f823fc7061624b86ad330862ba99bcebd478dce19b0'
+windows_x86_64 = 'cfc6e70f4daa794502023f90eb810756e678e90c7c98d8b95e55c26daa25c6e8'
