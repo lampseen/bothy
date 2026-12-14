@@ -15,7 +15,7 @@
 %global debug_package %{nil}
 
 Name:           bothy
-Version:        0.14.3
+Version:        0.14.4
 Release:        1%{?dist}
 Summary:        A terminal workspace assembled from tools you already have
 
@@ -75,6 +75,9 @@ go test ./...
 %{_datadir}/zsh/site-functions/_%{name}
 
 %changelog
+* Mon Dec 14 2026 Bryan Speelman <bryspeelm@pm.me> - 0.14.4-1
+- See https://github.com/lampseen/bothy/releases/tag/v0.14.4
+
 * Mon Dec 14 2026 Bryan Speelman <bryspeelm@pm.me> - 0.14.3-1
 - See https://github.com/lampseen/bothy/releases/tag/v0.14.3
 
