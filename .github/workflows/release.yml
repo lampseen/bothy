@@ -17,10 +17,10 @@ jobs:
   release:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
-      - uses: actions/setup-go@v5
+      - uses: actions/setup-go@v7
         with:
           go-version: '1.27'
       # The gates run again here rather than trusting the branch: a tag can be
@@ -36,7 +36,7 @@ jobs:
           v=$(sed -n 's/^Version:[[:space:]]*//p' packaging/bothy.spec)
           test "v$v" = "${GITHUB_REF_NAME}" || {
             echo "::error::tag ${GITHUB_REF_NAME} but the spec says $v"; exit 1; }
-      - uses: goreleaser/goreleaser-action@v6
+      - uses: goreleaser/goreleaser-action@v7
         with:
           version: '~> v2'
           args: release --clean
@@ -56,7 +56,7 @@ jobs:
       # the artifact it vouches for.
       - name: sign the release artifacts
         id: attest
-        uses: actions/attest-build-provenance@v2
+        uses: actions/attest-build-provenance@v4
         with:
           subject-path: |
             dist/bothy_*.tar.gz
