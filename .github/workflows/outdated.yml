@@ -24,8 +24,8 @@ jobs:
   outdated:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-go@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-go@v7
         with:
           go-version: '1.27'
       - run: make build
@@ -89,4 +89,81 @@ jobs:
           else
             gh issue create --title "Tool updates available" \
               --label tool-updates --body-file body.md
+          fi
+
+  # Weekly and reported through an issue, not a required check: an advisory
+  # published against Go would otherwise fail whichever unrelated pull request
+  # ran next.
+  vulns:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-go@v7
+        with:
+          go-version: '1.27'
+      # Installed on the runner only, so go.mod keeps its one dependency
+      # (PLAN.md §13).
+      - run: go install golang.org/x/vuln/cmd/govulncheck@latest
+
+      - name: scan the source and the last released binary
+        id: scan
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -uo pipefail
+          found=0
+
+          # The source answers for the next release, the binary for the one
+          # people are running: it keeps the standard library of the Go that
+          # built it, however current this runner's toolchain is.
+          {
+            echo "### Source, on $(go version | cut -d' ' -f3)"
+            echo '```'
+            govulncheck ./... || found=1
+            echo '```'
+            echo
+            if gh release download --pattern 'bothy_linux_amd64.tar.gz' --dir released \
+                && tar -xzf released/bothy_linux_amd64.tar.gz -C released bothy; then
+              echo "### Released binary, $(gh release view --json tagName --jq .tagName)"
+              echo '```'
+              govulncheck -mode=binary released/bothy || found=1
+              echo '```'
+              echo
+              echo "Binary mode lists every advisory against a linked symbol,"
+              echo "reachable or not. Clearing it takes a release built on a"
+              echo "fixed Go."
+            else
+              echo "No released binary to scan."
+            fi
+          } > body.md 2> scan.err
+          cat body.md scan.err
+          echo "found=$found" >> "$GITHUB_OUTPUT"
+
+      - name: open or update the tracking issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          FOUND: ${{ steps.scan.outputs.found }}
+        run: |
+          set -euo pipefail
+
+          gh label create vulnerabilities \
+            --description "govulncheck reported an advisory" \
+            --color B60205 2>/dev/null || true
+
+          existing=$(gh issue list --state open --label vulnerabilities \
+            --json number --jq '.[0].number // empty')
+
+          if [ "$FOUND" -eq 0 ]; then
+            if [ -n "$existing" ]; then
+              gh issue comment "$existing" --body "govulncheck reports nothing. Closing."
+              gh issue close "$existing"
+            fi
+            exit 0
+          fi
+
+          if [ -n "$existing" ]; then
+            gh issue edit "$existing" --body-file body.md
+          else
+            gh issue create --title "govulncheck reports advisories" \
+              --label vulnerabilities --body-file body.md
           fi
