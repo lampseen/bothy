@@ -16,16 +16,16 @@ windows_x86_64 = '7edac75ef96b7e9a01ebb251a21ee86ea365a09adcfb865f1ec3346a906153
 
 [[tool]]
 name = 'fzf'
-tag = 'v0.76.0'
-version = '0.76.0'
+tag = 'v0.77.0'
+version = '0.77.0'
 verified = ['linux_x86_64', 'linux_aarch64', 'darwin_x86_64', 'darwin_aarch64', 'windows_x86_64']
 
 [tool.sha256]
-darwin_aarch64 = 'f081dc20c9f255b9ad1d4258f4b0cbb62a394783047202c0782f9c1497de1b0a'
-darwin_x86_64 = 'bd9bda839b8c317845f3e1175cf061ec5c2ddf20a29211b3785a866538814bba'
-linux_aarch64 = '1c392676742a34bbadbfd8d8b5223836016a6da9afdc35e6785e32d57d5e85b4'
-linux_x86_64 = '7eb7b8db41cd3d996979cc816e79221613aa841ab895943b4156fca44177d4a5'
-windows_x86_64 = '5d6a8aa923a912ca29e06e954387f7fae12db33e65d8b3600e370c2657763c42'
+darwin_aarch64 = 'f43e590fdba241a84b4414fce7d81dba0dce74fd03a4e58ce27f9598940d9483'
+darwin_x86_64 = '92b032c369b1170cb11bb6794b22587c5b5f9526b199d61c03f64738cf393a46'
+linux_aarch64 = '9411e9793b2f01e355b01ff20e9ebf31eed485b8ff85c9fd9ce0e8ef22f52c3e'
+linux_x86_64 = '20d43040c0e5f188a0c7b24590dd77b7a8ad511dadd37407312ecbdeb7a28831'
+windows_x86_64 = '1b2336e0bc52dad38772a1139f6fdd902cf8bd660f2fd0a955e4c504029b4dfc'
 
 [[tool]]
 name = 'jq'
@@ -42,16 +42,16 @@ windows_x86_64 = 'a6fc67fedaf9128a3309a1e2ebb8b986aeccf70122ee46d2cb4849e423f0c6
 
 [[tool]]
 name = 'lazygit'
-tag = 'v0.68.0'
-version = '0.68.0'
+tag = 'v0.69.0'
+version = '0.69.0'
 verified = ['linux_x86_64', 'linux_aarch64', 'darwin_x86_64', 'darwin_aarch64', 'windows_x86_64']
 
 [tool.sha256]
-darwin_aarch64 = 'fe9fec74347dd42eb82d89c85ad0cfc8182b127d64ab1abc10168ae5c810862e'
-darwin_x86_64 = 'c1959acf74a07087eb5892a7064981a16b8438973723950a2936d6e76a3b1901'
-linux_aarch64 = '13b33efd07da18bb72728c794aafbcd5a5f6dd21ad427a235e4edf161660ccce'
-linux_x86_64 = 'a6d8b2b1e193f5a51cd69d7f33009d38842e57740a38099deb0a2865cd7c58a4'
-windows_x86_64 = 'b8268b59245b7c78267137000194ff23c9072c9d7797689b82f8c7f67e1687b8'
+darwin_aarch64 = '244401b25c72483ca2dba9d82d0f1bcc966d8a9447416248e40fcfda02afd71c'
+darwin_x86_64 = '13aa1d55df4105924720168ffcde5ea59d819361854c5189d74806f9221953da'
+linux_aarch64 = 'ab0770a6fc15f30642f0840b7fa36c50f718b153c4c1d5f81516249b8b3f6f93'
+linux_x86_64 = 'd4455e225c3bf0647175fec5469ba0bd0e356f165d6606c0ea7691d7d1f08108'
+windows_x86_64 = 'b21659ec3ce50d03a357dcf07da1404ecea6cadf98af46672d299d46c0336a96'
 
 [[tool]]
 name = 'ripgrep'
